@@ -4,17 +4,75 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>greenplasa dashboard</title>
 
     <link rel="stylesheet" href="./assets/css/style.css">
+
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+
 
 </head>
 
 <body>
 
-    
+    <div class="container">
+        <div class="row mt-3">
+            <div class="col-12">
+                <h1 class="header-font">Green Palace Market</h1>
+                <p class="form-floating">Experience the premium quality</p>
+            </div>
+        </div>
+        <div class="row mt-5">
+            <div class="col-4">
+                <img height="500"  width="500" src="./assets/img/logo.jpg" alt="">
+            </div>
+            <div  class="col-8 d-flex justify-content-center align-items-center">
+                <section class="card" style="max-width: 320px">
+                    <div class="card-body">
+                        <label class="label-font" for="floatingInput" >Product name</label>
+                        <div class="form-floating">
+                            <input type="text" class="form-control" id="txtProductName" placeholder="Product Name">
+                        </div>
+
+                        <label class="label-font" for="floatingInput">Product category</label>
+                        <div class="form-floating">
+                            <input type="text" class="form-control" id="txtCategory" placeholder="category">
+                        </div>
+
+                        <label class="label-font" for="floatingInput">Description</label>
+                        <div class="form-floating">
+                            <input type="text" class="form-control" id="txtDescription" placeholder="description">
+                        </div>
+
+                        <label class="label-font" for="floatingInput">Price</label>
+                        <div class="form-floating">
+                            <input type="number" class="form-control" id="unitPrice" placeholder="price" step="0.01" min="0">
+                        </div>
+
+                        <br><br><br>
+
+                        <div class="form-field">
+                            <input type="checkbox" id="checkIsActive" class="check" />
+                            <label for="checkIsActive">Is Available</label>
+                        </div>
+
+                        <br><br><br>
+
+                        <div class="row">
+                            <div class="col-6">
+                                <button type="button" class="btn-solid theme-accent" id="btnSaveProduct">save</button>
+                            </div>
+                            <div class="col-6">
+                                <button type="button" class="btn-solid theme-inverse" id="btnClearFields">clear</button>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
 
     <script src="./assets/js/app.js"></script>
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
