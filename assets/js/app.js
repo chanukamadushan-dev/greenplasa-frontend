@@ -5,8 +5,7 @@ function btnSaveProduct() {
         name: document.getElementById("txtProductName").value,
         category: document.getElementById("txtCategory").value,
         description: document.getElementById("txtDescription").value,
-        price: parseFloat(document.getElementById("unitPrice").value),
-        active: document.getElementById("checkIsActive").checked
+        price: parseFloat(document.getElementById("unitPrice").value)
     }
 
     console.log(requestBody);
@@ -33,6 +32,5 @@ document.getElementById("btnClearFields").addEventListener("click", () => {
     document.getElementById("txtCategory").value = "";
     document.getElementById("txtDescription").value = "";
     document.getElementById("unitPrice").value = "";
-    document.getElementById("checkIsActive").checked = false;
 }
 );
